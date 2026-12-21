@@ -1,12 +1,17 @@
 {
   "schema_version": "crossrealm.latest.v1",
-  "generated_at": "2026-12-15T10:13:28.314Z",
+  "generated_at": "2026-12-21T21:13:04.861Z",
   "branch": "main",
-  "head": "139786eb",
-  "total_commits": 2559,
-  "pushed_at": "2026-12-08T02:25:31Z",
+  "head": "03479eac",
+  "total_commits": 2560,
+  "pushed_at": "2026-12-15T10:13:28Z",
   "first_commit_at": "2026-09-23",
   "recent_commits": [
+    {
+      "short": "03479ea",
+      "at": "2026-12-15T10:13:28Z",
+      "subject": "chore(latest): refresh the showcase fact pack from main"
+    },
     {
       "short": "139786e",
       "at": "2026-12-08T02:25:31Z",
@@ -26,11 +31,6 @@
       "short": "adbb6bd",
       "at": "2026-11-25T13:03:01+08:00",
       "subject": "fix(ci): W-Z527 remove flaky wall-clock assertion from single-flight test (server CI red under load)"
-    },
-    {
-      "short": "8b38a9a",
-      "at": "2026-11-25T12:47:26+08:00",
-      "subject": "fix(showcase): W-Z526 derive novel-count static fallbacks from fact pack (webfetch saw stale 290 vs 292)"
     }
   ],
   "tracked_files": 2006,
